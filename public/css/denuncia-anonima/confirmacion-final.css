@@ -1,0 +1,1085 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f5f5f5;
+}
+
+.header {
+    background: linear-gradient(90deg, #1e3a8a 0%, #1e40af 100%);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    background: white;
+    color: #1e40af;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: lowercase;
+}
+
+.logo-text {
+    font-size: 13px;
+    line-height: 1.3;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.login-btn {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.nav-bar {
+    background: white;
+    padding: 2px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    overflow-x: visible;
+}
+
+.nav-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 8px 6px;
+    cursor: pointer;
+    color: #9ca3af;
+    transition: color 0.2s;
+    border-radius: 6px;
+    min-width: 50px;
+    text-align: center;
+}
+
+.nav-icon.active {
+    color: #10b981;
+    background: rgba(6, 182, 212, 0.1);
+}
+
+.nav-icon i,
+.nav-icon svg,
+.nav-icon .icon {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
+.nav-icon span,
+.nav-icon .nav-text {
+    font-size: 10px;
+    font-weight: 500;
+    white-space: nowrap;
+    display: block;
+    line-height: 1.2;
+}
+
+.main-container {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.confirmation-container {
+    max-width: 900px;
+    width: 100%;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.confirmation-content {
+    padding: 32px;
+}
+
+.logos-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.logo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-badge {
+    background: #2563eb;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: lowercase;
+}
+
+.logo-info {
+    font-size: 12px;
+    color: #6b7280;
+    line-height: 1.3;
+}
+
+.codigo-section {
+    text-align: right;
+}
+
+.codigo-label {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.codigo-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.caracteristicas-section {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 32px;
+}
+
+.caracteristicas-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 16px;
+}
+
+.caracteristicas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.caracteristica-item {
+    display: flex;
+    gap: 8px;
+}
+
+.caracteristica-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    min-width: 140px;
+}
+
+.caracteristica-value {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.datos-section {
+    margin-bottom: 24px;
+}
+
+.datos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.datos-item {
+    background: #f8fafc;
+    padding: 16px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.datos-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.datos-content {
+    font-size: 13px;
+    color: #6b7280;
+    line-height: 1.4;
+}
+
+.ubicacion-details {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.ubicacion-coords {
+    margin-top: 8px;
+    font-size: 11px;
+    color: #9ca3af;
+    font-family: monospace;
+}
+
+.action-controls {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.action-btn {
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.action-btn.email {
+    background: white;
+    color: #374151;
+    border: 1px solid #d1d5db;
+}
+
+.action-btn.email:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.action-btn.download {
+    background: white;
+    color: #374151;
+    border: 1px solid #d1d5db;
+}
+
+.action-btn.download:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.action-btn.primary {
+    background: #10b981;
+    color: white;
+}
+
+.action-btn.primary:hover {
+    background: #059669;
+}
+
+/* MODAL DE EMAIL */
+.email-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.email-modal.show {
+    display: flex;
+}
+
+.email-modal-content {
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    max-width: 400px;
+    width: 90%;
+}
+
+.email-modal-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.email-form-group {
+    margin-bottom: 20px;
+}
+
+.email-form-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+.email-form-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #374151;
+    transition: border-color 0.2s;
+}
+
+.email-form-input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.email-modal-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.email-modal-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.email-modal-btn.cancel {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.email-modal-btn.cancel:hover {
+    background: #e5e7eb;
+}
+
+.email-modal-btn.send {
+    background: #2563eb;
+    color: white;
+}
+
+.email-modal-btn.send:hover {
+    background: #1d4ed8;
+}
+
+/* MODAL DE COMUNICADO */
+.comunicado-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.comunicado-modal.hidden {
+    display: none;
+}
+
+.comunicado-content {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.comunicado-icon {
+    width: 80px;
+    height: 80px;
+    background: #10b981;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+}
+
+.comunicado-icon svg {
+    width: 40px;
+    height: 40px;
+    color: white;
+}
+
+.comunicado-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 16px;
+}
+
+.comunicado-subtitle {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+.comunicado-message {
+    font-size: 16px;
+    color: #374151;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.comunicado-codigo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 16px 0 24px;
+    padding: 12px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    border: 2px solid #e5e7eb;
+}
+
+.comunicado-note {
+    font-size: 13px;
+    color: #6b7280;
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+
+.comunicado-btn {
+    background: #10b981;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 32px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.comunicado-btn:hover {
+    background: #059669;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {
+    .header {
+        padding: 10px 20px;
+    }
+    
+    .nav-bar {
+        gap: 30px;
+        padding: 2px 15px;
+        justify-content: center;
+    }
+    
+    .nav-icon {
+        min-width: 45px;
+        padding: 6px 4px;
+    }
+    
+    .main-container {
+        padding: 30px 20px;
+    }
+    
+    .confirmation-container {
+        max-width: 100%;
+    }
+    
+    .confirmation-content {
+        padding: 24px;
+    }
+    
+    .caracteristicas-grid {
+        gap: 12px;
+    }
+    
+    .datos-grid {
+        gap: 16px;
+    }
+    
+    .caracteristica-label {
+        min-width: 120px;
+    }
+}
+
+/* Móviles (480px - 768px) */
+@media (max-width: 768px) {
+    .header {
+        padding: 8px 16px;
+        flex-wrap: wrap;
+    }
+    
+    .header-left {
+        gap: 16px;
+    }
+    
+    .logo {
+        font-size: 18px;
+        padding: 6px 12px;
+    }
+    
+    .logo-text {
+        font-size: 12px;
+    }
+    
+    .divider {
+        display: none;
+    }
+    
+    .login-btn {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+    
+    .nav-bar {
+        padding: 2px 12px;
+        gap: 15px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: center;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+    
+    .nav-bar::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .nav-icon {
+        padding: 6px 8px;
+        min-width: 50px;
+        flex-shrink: 0;
+        gap: 2px;
+    }
+    
+    .nav-icon i,
+    .nav-icon svg,
+    .nav-icon .icon {
+        font-size: 14px;
+        width: 14px;
+        height: 14px;
+    }
+    
+    .nav-icon span,
+    .nav-icon .nav-text {
+        font-size: 9px;
+        line-height: 1.1;
+    }
+    
+    .main-container {
+        padding: 16px 12px;
+    }
+    
+    .confirmation-container {
+        border-radius: 8px;
+    }
+    
+    .confirmation-content {
+        padding: 20px 16px;
+    }
+    
+    .logos-section {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px;
+        text-align: center;
+        margin-bottom: 24px;
+    }
+    
+    .logo-item {
+        justify-content: center;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .logo-badge {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+    
+    .logo-info {
+        font-size: 11px;
+        text-align: center;
+    }
+    
+    .codigo-section {
+        text-align: center;
+    }
+    
+    .codigo-label {
+        font-size: 13px;
+    }
+    
+    .codigo-value {
+        font-size: 16px;
+    }
+    
+    .caracteristicas-section {
+        padding: 16px;
+        margin-bottom: 20px;
+    }
+    
+    .caracteristicas-title {
+        font-size: 15px;
+        text-align: center;
+        margin-bottom: 16px;
+    }
+    
+    .caracteristicas-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .caracteristica-item {
+        flex-direction: column;
+        gap: 4px;
+        padding: 12px;
+        background: #f8fafc;
+        border-radius: 6px;
+    }
+    
+    .caracteristica-label {
+        font-size: 13px;
+        min-width: auto;
+        font-weight: 600;
+    }
+    
+    .caracteristica-value {
+        font-size: 13px;
+        color: #374151;
+    }
+    
+    .datos-section {
+        margin-bottom: 20px;
+    }
+    
+    .datos-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .datos-item {
+        padding: 16px;
+    }
+    
+    .datos-title {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+    
+    .datos-content {
+        font-size: 12px;
+    }
+    
+    .ubicacion-details {
+        font-size: 11px;
+        margin-top: 6px;
+    }
+    
+    .ubicacion-coords {
+        font-size: 10px;
+        margin-top: 6px;
+        word-break: break-all;
+    }
+    
+    .action-controls {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 30px;
+        padding: 0 16px;
+    }
+    
+    .action-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 24px;
+        font-size: 16px;
+    }
+    
+    .email-modal-content {
+        padding: 24px;
+        width: 95%;
+        max-width: 350px;
+    }
+    
+    .email-modal-title {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+    
+    .email-form-group {
+        margin-bottom: 16px;
+    }
+    
+    .email-form-label {
+        font-size: 15px;
+    }
+    
+    .email-form-input {
+        padding: 14px 12px;
+        font-size: 16px;
+    }
+    
+    .email-modal-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .email-modal-btn {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+    
+    .comunicado-content {
+        padding: 24px;
+        width: 95%;
+        max-width: 400px;
+    }
+    
+    .comunicado-icon {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 20px;
+    }
+    
+    .comunicado-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .comunicado-title {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+    
+    .comunicado-subtitle {
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+    
+    .comunicado-message {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+    
+    .comunicado-codigo {
+        font-size: 18px;
+        margin: 12px 0 20px;
+        padding: 10px;
+    }
+    
+    .comunicado-note {
+        font-size: 12px;
+        margin-bottom: 24px;
+    }
+    
+    .comunicado-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 24px;
+        font-size: 16px;
+    }
+}
+
+/* Móviles pequeños (hasta 480px) */
+@media (max-width: 480px) {
+    .header {
+        padding: 6px 12px;
+    }
+    
+    .logo {
+        font-size: 16px;
+        padding: 4px 8px;
+    }
+    
+    .logo-text {
+        display: none;
+    }
+    
+    .login-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+    
+    .nav-bar {
+        padding: 1px 8px;
+        gap: 12px;
+        justify-content: center;
+    }
+    
+    .nav-icon {
+        min-width: 45px;
+        padding: 4px 6px;
+    }
+    
+    .nav-icon i,
+    .nav-icon svg,
+    .nav-icon .icon {
+        font-size: 12px;
+        width: 12px;
+        height: 12px;
+    }
+    
+    .nav-icon span,
+    .nav-icon .nav-text {
+        font-size: 8px;
+    }
+    
+    .main-container {
+        padding: 12px 8px;
+    }
+    
+    .confirmation-content {
+        padding: 16px 12px;
+    }
+    
+    .logos-section {
+        padding: 12px;
+    }
+    
+    .logo-badge {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+    
+    .codigo-value {
+        font-size: 14px;
+    }
+    
+    .caracteristicas-section {
+        padding: 12px;
+    }
+    
+    .caracteristicas-title {
+        font-size: 14px;
+    }
+    
+    .caracteristica-item {
+        padding: 10px;
+    }
+    
+    .caracteristica-label,
+    .caracteristica-value {
+        font-size: 12px;
+    }
+    
+    .datos-item {
+        padding: 12px;
+    }
+    
+    .datos-title {
+        font-size: 12px;
+    }
+    
+    .datos-content {
+        font-size: 11px;
+    }
+    
+    .ubicacion-details {
+        font-size: 10px;
+    }
+    
+    .ubicacion-coords {
+        font-size: 9px;
+    }
+    
+    .action-controls {
+        padding: 0 12px;
+        margin-top: 24px;
+    }
+    
+    .action-btn {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+    
+    .email-modal-content {
+        padding: 20px;
+    }
+    
+    .email-modal-title {
+        font-size: 16px;
+    }
+    
+    .email-modal-btn {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+    
+    .comunicado-content {
+        padding: 20px;
+    }
+    
+    .comunicado-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .comunicado-icon svg {
+        width: 25px;
+        height: 25px;
+    }
+    
+    .comunicado-title {
+        font-size: 18px;
+    }
+    
+    .comunicado-codigo {
+        font-size: 16px;
+        padding: 8px;
+    }
+    
+    .comunicado-btn {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+}
+
+/* Orientación horizontal en móviles */
+@media (max-width: 768px) and (orientation: landscape) {
+    .logos-section {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .logo-item {
+        flex-direction: row;
+    }
+    
+    .codigo-section {
+        text-align: right;
+    }
+    
+    .caracteristicas-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+    
+    .caracteristica-item {
+        flex-direction: row;
+        gap: 8px;
+    }
+    
+    .datos-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    
+    .action-controls {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .action-btn {
+        width: auto;
+        min-width: 140px;
+        flex: 1;
+        max-width: 200px;
+    }
+    
+    .email-modal-actions {
+        flex-direction: row;
+    }
+    
+    .email-modal-btn {
+        width: auto;
+        min-width: 120px;
+    }
+    
+    .comunicado-btn {
+        width: auto;
+        min-width: 200px;
+    }
+}
+
+/* Mejoras para touch devices */
+@media (hover: none) and (pointer: coarse) {
+    .action-btn {
+        min-height: 48px;
+        padding: 16px 24px;
+    }
+    
+    .login-btn {
+        min-height: 44px;
+    }
+    
+    .nav-icon {
+        min-height: 36px;
+        padding: 8px 6px;
+    }
+    
+    .email-form-input {
+        min-height: 48px;
+    }
+    
+    .email-modal-btn,
+    .comunicado-btn {
+        min-height: 48px;
+        padding: 16px 24px;
+    }
+}
+
+/* Accesibilidad  */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

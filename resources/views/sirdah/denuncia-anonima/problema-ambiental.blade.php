@@ -1,0 +1,227 @@
+@extends('layouts.app')
+
+@section('title', 'Problema Ambiental - SIRDAH')
+<link rel="stylesheet" href="{{ asset('css/denuncia-anonima/problema.css') }}">
+
+
+@section('content')
+<!-- Header -->
+<header class="bg-emerald-600  mb-1 px-0 py-0 w-full">
+    <div class=" mx-2 px-4 py-2">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-8">
+                <!-- logo de del GOREHCO Huanuco -->
+                <div class="flex items-center space-x-4">
+                    <img src="{{ asset('images/logo.png') }}" alt="Logo" class="w-25 h-14">
+                </div>
+            <div class="h-12 w-px bg-white opacity-50"></div>
+                <!-- SIRDAH -->
+                <div class="flex items-center space-x-4">
+                   
+                        <span class="text-4xl font-bold text-white">sirdah</span>
+                    
+                    <div class="text-white">
+                        <div class="text-sm font-medium">Sistema Regional de Denuncias </div>
+                        <div class="text-sm font-medium">Ambientales de Huánuco</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- iconos de navegacion -->
+<div class="nav-bar">
+    <div class="nav-icon">
+        <svg width="28" height="25" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+        </svg>
+    </div>
+    <!-- icono de navegacion ubicacion-->
+    <div class="nav-icon ">
+        <svg width="28" height="25" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+        </svg>
+    </div>
+     <!-- icono de navegacion problemas-->
+    <div class="nav-icon active">
+        <svg width="28" height="25" fill="currentColor" viewBox="0 0 25 25">
+            <path fill-rule="evenodd" d="M12 2a10 10 0 00-7.07 17.07A10 10 0 0012 22a10 10 0 000-20zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" clip-rule="evenodd"/>
+        </svg>
+    </div>
+     <!-- icono de navegacion presunto responsable-->
+    <div class="nav-icon">
+        <svg width="30" height="25" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4S8 5.79 8 8s1.79 4 4 4zm0 2c-3.33 0-10 1.67-10 5v1h20v-1c0-3.33-6.67-5-10-5z" clip-rule="evenodd"/>
+        </svg>
+    </div>
+     <!-- icono de navegacion archivo-->
+    <div class="nav-icon">
+        <svg width="28" height="25" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/>
+            <path fill-rule="evenodd" d="M2 6a2 2 0 012-2h4l2 2h6a2 2 0 012 2v7a2 2 0 01-2 2H4a2 2 0 01-2-2V6z" clip-rule="evenodd"/>
+        </svg>
+    </div>
+      <!-- icono de navegacion denuncia-->
+    <div class="nav-icon">
+        <svg width="28" height="25" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M6 2a2 2 0 00-2 2v16a2 2 0 002 2h9a2 2 0 002-2V9l-5-5H6zm7 1.5L18.5 9H13a1 1 0 01-1-1V3.5z"/>
+        </svg>
+    </div>
+</div>
+
+
+<!-- Main Content -->
+<div class="main-container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Problema ambiental</h2>
+        <p style="text-align: justify;">Describe únicamente los hechos que presuntamente pudieran constituir el incumplimiento de una obligación ambiental fiscalizable, indicando fecha, lugar y circunstancias.</p>
+    </div>
+    
+    <!-- Content Area -->
+    <div class="content-area">
+        <div class="form-container">
+            <h1 class="form-title">Problema ambiental</h1>
+            
+            <form id="problemaForm">
+                <div class="form-group">
+                    <label for="descripcion" class="form-label">
+                        Descríbenos tu caso <span class="required">*</span>
+                    </label>
+                    <textarea 
+                        id="descripcion" 
+                        name="descripcion_problema" 
+                        class="form-textarea" 
+                        placeholder="Descríbenos el problema"
+                        maxlength="2000"
+                        required
+                    ></textarea>
+                    <div class="char-counter">
+                        <span id="charCount">0</span>/2000 caracteres
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <small style="color: #6b7280;">Campo obligatorio <span class="required">*</span></small>
+                </div>
+            </form>
+            
+            <div class="navigation-controls">
+                <a href="{{ route('denuncia_anonima.ubicacion') }}" class="nav-btn secondary">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd"/>
+                    </svg>
+                    Regresar
+                </a>
+                <button onclick="continueToNext()" class="nav-btn primary" id="continueBtn" disabled>
+                    Continuar
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+@endsection
+
+@push('scripts')
+<script>
+const textarea = document.getElementById('descripcion');
+const charCount = document.getElementById('charCount');
+const continueBtn = document.getElementById('continueBtn');
+
+// Contador de caracteres
+textarea.addEventListener('input', function() {
+    const length = this.value.length;
+    charCount.textContent = length;
+    
+    // Habilitar/deshabilitar botón continuar
+    if (length >= 10) {
+        continueBtn.disabled = false;
+    } else {
+        continueBtn.disabled = true;
+    }
+});
+
+// Continuar al siguiente paso
+function continueToNext() {
+    const descripcion = textarea.value.trim();
+    
+    if (descripcion.length < 10) {
+        alert('La descripción debe tener al menos 10 caracteres');
+        return;
+    }
+    
+    const continueBtn = document.getElementById('continueBtn');
+    continueBtn.disabled = true;
+    
+    // Enviar datos
+    fetch('{{ route("denuncia_anonima.problema_ambiental.guardar") }}', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            'X-CSRF-TOKEN': '{{ csrf_token() }}',
+            'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+            descripcion_problema: descripcion,
+            seccion: 'problema_ambiental'
+        })
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        return response.json();
+    })
+    .then(data => {
+        console.log('Respuesta del servidor:', data);
+        
+        if (data.success) {
+            // Verificar que next_step existe antes de redirigir
+            if (data.next_step) {
+                window.location.href = data.next_step;
+            } else {
+                // Fallback: redirigir manualmente al siguiente paso
+                window.location.href = '{{ route("denuncia_anonima.denunciado") }}';
+            }
+        } else {
+            throw new Error(data.message || 'Error desconocido');
+        }
+    })
+    .catch(error => {
+        console.error('Error completo:', error);
+        alert('Error al guardar: ' + error.message);
+        continueBtn.disabled = false;
+    });
+}
+
+// Cargar datos existentes si los hay
+document.addEventListener('DOMContentLoaded', function() {
+    // Cargar datos existentes de la sesión
+    fetch('{{ route("denuncia_anonima.obtener_datos") }}?seccion=problema_ambiental', {
+        method: 'GET',
+        headers: {
+            'Accept': 'application/json',
+            'X-CSRF-TOKEN': '{{ csrf_token() }}'
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success && data.datos && data.datos.descripcion_problema) {
+            const descripcion = data.datos.descripcion_problema;
+            document.getElementById('descripcion').value = descripcion;
+            document.getElementById('charCount').textContent = descripcion.length;
+            if (descripcion.length >= 10) {
+                document.getElementById('continueBtn').disabled = false;
+            }
+        }
+    })
+    .catch(error => {
+        console.error('Error cargando datos:', error);
+    });
+});
+</script>
+@endpush

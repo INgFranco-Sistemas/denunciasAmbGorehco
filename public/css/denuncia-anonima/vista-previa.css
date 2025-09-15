@@ -1,0 +1,840 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f5f5f5;
+}
+
+.header {
+    background: linear-gradient(90deg, #1e3a8a 0%, #1e40af 100%);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    background: rgb(255, 255, 255);
+    color: #1e40af;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: lowercase;
+}
+
+.logo-text {
+    font-size: 13px;
+    line-height: 1.3;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.login-btn {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.nav-bar {
+    background: white;
+    padding: 4px 30px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.nav-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 12px;
+    cursor: pointer;
+    color: #9ca3af;
+    transition: color 0.2s;
+    border-radius: 8px;
+}
+
+.nav-icon.active {
+    color: #10b981;
+    background: rgba(6, 182, 212, 0.1);
+}
+
+.main-container {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.preview-container {
+    max-width: 900px;
+    width: 100%;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.preview-header {
+    background: #fef3c7;
+    border-bottom: 1px solid #f59e0b;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.warning-icon {
+    width: 20px;
+    height: 20px;
+    color: #f59e0b;
+}
+
+.preview-warning {
+    color: #92400e;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.preview-content {
+    padding: 5px;
+}
+
+.preview-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #f59e0b;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.logos-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f1f1f2;
+    border-radius: 10px;
+}
+
+.logo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-badge {
+    background: #2563eb;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: lowercase;
+}
+
+.logo-info {
+    font-size: 12px;
+    color: #6b7280;
+    line-height: 1.3;
+}
+
+.codigo-section {
+    text-align: right;
+}
+
+.codigo-label {
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 4px;
+}
+
+.codigo-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.caracteristicas-section {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 1px;
+}
+
+.caracteristicas-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 14px;
+}
+
+.caracteristicas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.caracteristica-item {
+    display: flex;
+    gap: 8px;
+}
+
+.caracteristica-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    min-width: 140px;
+}
+
+.caracteristica-value {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.datos-section {
+    margin-bottom: 24px;
+}
+
+.datos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.datos-item {
+    background: #f8fafc;
+    padding: 16px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.datos-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.datos-content {
+    font-size: 13px;
+    color: #6b7280;
+    line-height: 1.4;
+}
+
+.ubicacion-details {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.ubicacion-coords {
+    margin-top: 8px;
+    font-size: 11px;
+    color: #9ca3af;
+    font-family: monospace;
+}
+
+.navigation-controls {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.nav-btn {
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.nav-btn.secondary {
+    background: white;
+    color: #374151;
+    border: 1px solid #d1d5db;
+}
+
+.nav-btn.secondary:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.nav-btn.primary {
+    background: #10b981;
+    color: white;
+}
+
+.nav-btn.primary:hover {
+    background: #10b981;
+}
+
+/* Modal de confirmación */
+.confirmation-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.confirmation-modal.show {
+    display: flex;
+}
+
+.confirmation-modal-content {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.confirmation-modal-icon {
+    width: 24px;
+    height: 24px;
+    color: #f59e0b;
+    margin: 0 auto 16px;
+}
+
+.confirmation-modal-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 32px;
+    line-height: 1.5;
+}
+
+.confirmation-modal-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.confirmation-modal-btn {
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.confirmation-modal-btn.secondary {
+    background: white;
+    color: #374151;
+    border: 1px solid #d1d5db;
+}
+
+.confirmation-modal-btn.secondary:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.confirmation-modal-btn.primary {
+    background: #10b981;
+    color: white;
+}
+
+.confirmation-modal-btn.primary:hover {
+    background: #059669;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {
+    .header {
+        padding: 10px 20px;
+    }
+    
+    .nav-bar {
+        padding: 4px 20px;
+        gap: 40px;
+    }
+    
+    .main-container {
+        padding: 16px;
+    }
+    
+    .preview-container {
+        max-width: 100%;
+    }
+    
+    .preview-content {
+        padding: 20px;
+    }
+    
+    .preview-title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+    
+    .caracteristicas-grid {
+        gap: 12px;
+    }
+    
+    .datos-grid {
+        gap: 16px;
+    }
+    
+    .caracteristica-label {
+        min-width: 120px;
+    }
+}
+
+/* Móviles (480px - 768px) */
+@media (max-width: 768px) {
+    .header {
+        padding: 8px 16px;
+        flex-wrap: wrap;
+    }
+    
+    .header-left {
+        gap: 12px;
+    }
+    
+    .logo {
+        font-size: 18px;
+        padding: 6px 12px;
+    }
+    
+    .logo-text {
+        font-size: 11px;
+    }
+    
+    .divider {
+        display: none;
+    }
+    
+    .login-btn {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+    
+    .nav-bar {
+        padding: 4px 16px;
+        gap: 20px;
+        overflow-x: auto;
+        justify-content: flex-start;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .nav-icon {
+        padding: 8px 12px;
+        min-width: 60px;
+        flex-shrink: 0;
+    }
+    
+    .main-container {
+        padding: 12px;
+    }
+    
+    .preview-container {
+        border-radius: 8px;
+    }
+    
+    .preview-header {
+        padding: 12px 16px;
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+    
+    .preview-warning {
+        font-size: 11px;
+    }
+    
+    .preview-content {
+        padding: 16px;
+    }
+    
+    .preview-title {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+    
+    .logos-section {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    .logo-item {
+        justify-content: center;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .logo-badge {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+    
+    .logo-info {
+        font-size: 11px;
+        text-align: center;
+    }
+    
+    .codigo-section {
+        text-align: center;
+    }
+    
+    .codigo-label {
+        font-size: 13px;
+    }
+    
+    .codigo-value {
+        font-size: 16px;
+    }
+    
+    .caracteristicas-section {
+        padding: 16px;
+        margin-bottom: 16px;
+    }
+    
+    .caracteristicas-title {
+        font-size: 15px;
+        text-align: center;
+        margin-bottom: 16px;
+    }
+    
+    .caracteristicas-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .caracteristica-item {
+        flex-direction: column;
+        gap: 4px;
+        padding: 12px;
+        background: #f8fafc;
+        border-radius: 6px;
+    }
+    
+    .caracteristica-label {
+        font-size: 13px;
+        min-width: auto;
+        font-weight: 600;
+    }
+    
+    .caracteristica-value {
+        font-size: 13px;
+        color: #374151;
+    }
+    
+    .datos-section {
+        margin-bottom: 20px;
+    }
+    
+    .datos-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .datos-item {
+        padding: 16px;
+    }
+    
+    .datos-title {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+    
+    .datos-content {
+        font-size: 12px;
+    }
+    
+    .ubicacion-details {
+        font-size: 11px;
+        margin-top: 6px;
+    }
+    
+    .ubicacion-coords {
+        font-size: 10px;
+        margin-top: 6px;
+        word-break: break-all;
+    }
+    
+    .navigation-controls {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 30px;
+        padding: 0 16px;
+    }
+    
+    .nav-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 24px;
+        font-size: 16px;
+    }
+    
+    .confirmation-modal-content {
+        padding: 24px;
+        width: 95%;
+        max-width: 350px;
+    }
+    
+    .confirmation-modal-title {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+    
+    .confirmation-modal-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .confirmation-modal-btn {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+}
+
+/* Móviles pequeños (hasta 480px) */
+@media (max-width: 480px) {
+    .header {
+        padding: 6px 12px;
+    }
+    
+    .logo {
+        font-size: 16px;
+        padding: 4px 8px;
+    }
+    
+    .logo-text {
+        display: none;
+    }
+    
+    .login-btn {
+        padding: 6px 12px;
+        font-size: 11px;
+    }
+    
+    .nav-bar {
+        padding: 2px 12px;
+        gap: 15px;
+    }
+    
+    .nav-icon {
+        padding: 6px 8px;
+        min-width: 50px;
+    }
+    
+    .main-container {
+        padding: 8px;
+    }
+    
+    .preview-content {
+        padding: 12px;
+    }
+    
+    .preview-title {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+    
+    .logos-section {
+        padding: 12px;
+    }
+    
+    .logo-badge {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+    
+    .codigo-value {
+        font-size: 14px;
+    }
+    
+    .caracteristicas-section {
+        padding: 12px;
+    }
+    
+    .caracteristicas-title {
+        font-size: 14px;
+    }
+    
+    .caracteristica-item {
+        padding: 10px;
+    }
+    
+    .caracteristica-label,
+    .caracteristica-value {
+        font-size: 12px;
+    }
+    
+    .datos-item {
+        padding: 12px;
+    }
+    
+    .datos-title {
+        font-size: 12px;
+    }
+    
+    .datos-content {
+        font-size: 11px;
+    }
+    
+    .ubicacion-details {
+        font-size: 10px;
+    }
+    
+    .ubicacion-coords {
+        font-size: 9px;
+    }
+    
+    .navigation-controls {
+        padding: 0 12px;
+        margin-top: 24px;
+    }
+    
+    .nav-btn {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+    
+    .confirmation-modal-content {
+        padding: 20px;
+    }
+    
+    .confirmation-modal-title {
+        font-size: 14px;
+    }
+    
+    .confirmation-modal-btn {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+}
+
+/* Orientación horizontal en móviles */
+@media (max-width: 768px) and (orientation: landscape) {
+    .logos-section {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .logo-item {
+        flex-direction: row;
+    }
+    
+    .codigo-section {
+        text-align: right;
+    }
+    
+    .caracteristicas-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+    
+    .caracteristica-item {
+        flex-direction: row;
+        gap: 8px;
+    }
+    
+    .datos-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    
+    .navigation-controls {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .nav-btn {
+        width: auto;
+        min-width: 140px;
+        flex: 1;
+        max-width: 200px;
+    }
+    
+    .confirmation-modal-actions {
+        flex-direction: row;
+    }
+    
+    .confirmation-modal-btn {
+        width: auto;
+        min-width: 120px;
+    }
+}
+
+/* Mejoras para touch devices */
+@media (hover: none) and (pointer: coarse) {
+    .nav-btn {
+        min-height: 48px;
+        padding: 16px 24px;
+    }
+    
+    .login-btn {
+        min-height: 44px;
+    }
+    
+    .nav-icon {
+        min-height: 36px;
+        padding: 8px 12px;
+    }
+    
+    .confirmation-modal-btn {
+        min-height: 48px;
+        padding: 16px 24px;
+    }
+}

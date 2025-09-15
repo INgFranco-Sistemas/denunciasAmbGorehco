@@ -1,0 +1,755 @@
+/* Reset y base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg, #1e3a8a 0%, #1e40af 100%);
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  background: white;
+  color: #1e40af;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 20px;
+  text-transform: lowercase;
+}
+
+.logo-text {
+  font-size: 13px;
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.divider {
+  width: 1px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.login-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+/* Navegación */
+.nav-bar {
+  background: white;
+  padding: 4px 30px;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.nav-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px;
+  cursor: pointer;
+  color: #9ca3af;
+  transition: color 0.2s;
+  border-radius: 8px;
+}
+
+.nav-icon.active {
+  color: #10b981;
+  background: rgba(6, 182, 212, 0.1);
+}
+
+/* Contenedor principal */
+.main-container {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.confirmation-container {
+  max-width: 900px;
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.confirmation-content {
+  padding: 32px;
+}
+
+/* Sección de logos */
+.logos-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.logo-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-badge {
+  background: #2563eb;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: lowercase;
+}
+
+.logo-info {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.3;
+}
+
+.codigo-section {
+  text-align: right;
+}
+
+.codigo-label {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.codigo-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Características */
+.caracteristicas-section {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+}
+
+.caracteristicas-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+.caracteristicas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.caracteristica-item {
+  display: flex;
+  gap: 8px;
+}
+
+.caracteristica-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  min-width: 140px;
+}
+
+.caracteristica-value {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Datos */
+.datos-section {
+  margin-bottom: 24px;
+}
+
+.datos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.datos-item {
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #2563eb;
+}
+
+.datos-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.datos-content {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+.ubicacion-details {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.ubicacion-coords {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #9ca3af;
+  font-family: monospace;
+}
+
+/* Controles de acción */
+.action-controls {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.action-btn {
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.action-btn.email {
+  background: white;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.action-btn.email:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.action-btn.download {
+  background: white;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.action-btn.download:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.action-btn.primary {
+  background: #10b981;
+  color: white;
+}
+
+.action-btn.primary:hover {
+  background: #059669;
+}
+
+/* Modal de email */
+.email-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+}
+
+.email-modal.show {
+  display: flex;
+}
+
+.email-modal-content {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+}
+
+.email-modal-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.email-form-group {
+  margin-bottom: 20px;
+}
+
+.email-form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.email-form-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #374151;
+  transition: border-color 0.2s;
+}
+
+.email-form-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.email-modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.email-modal-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.email-modal-btn.cancel {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.email-modal-btn.cancel:hover {
+  background: #e5e7eb;
+}
+
+.email-modal-btn.send {
+  background: #2563eb;
+  color: white;
+}
+
+.email-modal-btn.send:hover {
+  background: #1d4ed8;
+}
+
+/* Modal de comunicado */
+.comunicado-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.comunicado-modal.hidden {
+  display: none;
+}
+
+.comunicado-content {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.comunicado-icon {
+  width: 80px;
+  height: 80px;
+  background: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.comunicado-icon svg {
+  width: 40px;
+  height: 40px;
+  color: white;
+}
+
+.comunicado-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+.comunicado-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.comunicado-message {
+  font-size: 16px;
+  color: #374151;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.comunicado-codigo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 16px 0 24px;
+  padding: 12px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  border: 2px solid #e5e7eb;
+}
+
+.comunicado-note {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin-bottom: 32px;
+}
+
+.comunicado-btn {
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 32px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.comunicado-btn:hover {
+  background: #059669;
+}
+
+/* Agregando estilos responsive para dispositivos móviles */
+/* Responsive para móviles */
+@media (max-width: 767px) {
+  /* Header compacto */
+  .header {
+    padding: 8px 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .header-left {
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 16px;
+    padding: 6px 12px;
+  }
+
+  .logo-text {
+    font-size: 11px;
+  }
+
+  .divider {
+    height: 30px;
+  }
+
+  .login-btn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+
+  /* Navegación horizontal con scroll */
+  .nav-bar {
+    padding: 8px 16px;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    justify-content: flex-start;
+  }
+
+  .nav-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-icon {
+    padding: 8px 12px;
+    min-width: 60px;
+    font-size: 12px;
+  }
+
+  /* Contenedor principal */
+  .main-container {
+    padding: 16px;
+  }
+
+  .confirmation-content {
+    padding: 20px;
+  }
+
+  /* Sección de logos - layout vertical */
+  .logos-section {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+    padding: 16px;
+  }
+
+  .codigo-section {
+    text-align: center;
+  }
+
+  .logo-badge {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .codigo-value {
+    font-size: 16px;
+  }
+
+  /* Características - una columna */
+  .caracteristicas-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .caracteristica-item {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .caracteristica-label {
+    min-width: auto;
+    font-size: 13px;
+  }
+
+  .caracteristica-value {
+    font-size: 13px;
+  }
+
+  /* Datos - una columna */
+  .datos-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .datos-item {
+    padding: 12px;
+  }
+
+  .datos-title {
+    font-size: 13px;
+  }
+
+  .datos-content {
+    font-size: 12px;
+  }
+
+  /* Botones de acción - apilados verticalmente */
+  .action-controls {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .action-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 20px;
+    font-size: 14px;
+  }
+
+  /* Modal de email responsive */
+  .email-modal-content {
+    padding: 24px;
+    margin: 16px;
+  }
+
+  .email-modal-title {
+    font-size: 18px;
+  }
+
+  .email-modal-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .email-modal-btn {
+    width: 100%;
+    padding: 12px;
+  }
+
+  /* Modal de comunicado responsive */
+  .comunicado-content {
+    padding: 24px;
+    margin: 16px;
+  }
+
+  .comunicado-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 16px;
+  }
+
+  .comunicado-icon svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .comunicado-title {
+    font-size: 20px;
+  }
+
+  .comunicado-codigo {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .comunicado-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Agregando breakpoint intermedio para tablets */
+/* Responsive para tablets */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .main-container {
+    padding: 24px;
+  }
+
+  .confirmation-content {
+    padding: 28px;
+  }
+
+  .nav-bar {
+    gap: 40px;
+  }
+
+  .caracteristicas-grid {
+    gap: 14px;
+  }
+
+  .datos-grid {
+    gap: 20px;
+  }
+
+  .action-controls {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .action-btn {
+    flex: 1;
+    min-width: 140px;
+  }
+}
+
+/* Agregando prevención de zoom en iOS */
+/* Prevenir zoom automático en iOS */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  select,
+  textarea,
+  input[type="text"],
+  input[type="password"],
+  input[type="datetime"],
+  input[type="datetime-local"],
+  input[type="date"],
+  input[type="month"],
+  input[type="time"],
+  input[type="week"],
+  input[type="number"],
+  input[type="email"],
+  input[type="url"],
+  input[type="search"],
+  input[type="tel"],
+  input[type="color"] {
+    font-size: 16px;
+  }
+}
+
+/* Agregando soporte para hover solo en dispositivos que lo soportan */
+/* Hover solo en dispositivos que lo soportan */
+@media (hover: hover) {
+  .login-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+
+  .nav-icon:hover {
+    background: rgba(6, 182, 212, 0.05);
+  }
+}
